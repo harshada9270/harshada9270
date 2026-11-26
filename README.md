@@ -59,7 +59,7 @@ Freelance Full-Stack Development
 
 <br/>
 
-<a href="https://artistic-spacez--artistic-spacez-dev.asia-southeast1.hosted.app/">
+<a href="https://www.artisticspacez.com/">
 <img src="https://img.shields.io/badge/VIEW_LIVE_PROJECT-252525?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Artistic Spacez"/>
 </a>
 
